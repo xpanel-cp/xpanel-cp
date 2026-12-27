@@ -1,356 +1,155 @@
-
-<div align="center">
-
-<img src="assets/xnet-banner.png" width="100%" alt="X-NET — Advanced Network Infrastructure Platform">
-
-<br>
-
-# X-NET
-
-### Advanced Network Management & Infrastructure Platform
-
-**Secure. Scalable. Intelligent.**
-
-A unified platform for managing network infrastructure, distributed servers, connections, and advanced routing systems.
-
-<br>
-
-<a href="https://github.com/xpanel-cp/x-net">
-  <img src="https://img.shields.io/badge/CORE%20PROJECT-X--NET-1677FF?style=for-the-badge&logo=github&logoColor=white" alt="Core Project">
-</a>
-<a href="https://github.com/xpanel-cp/x-net/releases/latest">
-  <img src="https://img.shields.io/github/v/release/xpanel-cp/x-net?style=for-the-badge&label=LATEST%20RELEASE&color=8B5CF6" alt="Latest Release">
-</a>
-<a href="https://github.com/xpanel-cp/x-net/stargazers">
-  <img src="https://img.shields.io/github/stars/xpanel-cp/x-net?style=for-the-badge&label=STARS&color=F59E0B" alt="GitHub Stars">
-</a>
-
-<br><br>
-
-[**Explore Project**](https://github.com/xpanel-cp/x-net) ·
-[**Latest Releases**](https://github.com/xpanel-cp/x-net/releases) ·
-[**Report an Issue**](https://github.com/xpanel-cp/x-net/issues) ·
-[**Organization**](https://github.com/xpanel-cp)
-
-<br>
-
-</div>
-
----
-
-<div align="center">
-
-## ENGINEERED FOR MODERN NETWORK INFRASTRUCTURE
-
-</div>
-
-X-NET is a modular network infrastructure management platform built to simplify the administration of modern server environments.
-
-Combining centralized management, distributed agent architecture, advanced connection management, and intelligent network routing, X-NET provides administrators with a unified environment for controlling their infrastructure.
-
-Our focus is on three fundamental principles:
-
-<table>
-<tr>
-<td align="center" width="33%">
-<br>
-<strong>🔐 SECURITY</strong>
-<br><br>
-Secure infrastructure management and granular access control.
-<br><br>
-</td>
-<td align="center" width="33%">
-<br>
-<strong>⚡ PERFORMANCE</strong>
-<br><br>
-Efficient resource utilization and optimized network operations.
-<br><br>
-</td>
-<td align="center" width="33%">
-<br>
-<strong>🌐 SCALABILITY</strong>
-<br><br>
-Flexible architecture designed for distributed environments.
-<br><br>
-</td>
-</tr>
-</table>
-
----
-
-## Platform Capabilities
-
-A comprehensive collection of tools for infrastructure administration and network management.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🖥️ Infrastructure Management
-
-- Centralized server administration
-- Multi-node architecture
-- Agent-based infrastructure
-- Remote node management
-- Server health monitoring
-- Real-time status monitoring
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ Security & Access Control
-
-- Role-Based Access Control (RBAC)
-- Super Admin and Operator roles
-- Reseller and agent permissions
-- Connection restrictions
-- IP-based access policies
-- Automated security controls
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Network & Protocol Management
-
-- SSH connection management
-- TCP and TLS transport
-- WebSocket transport
-- Dropbear SSH
-- SlowDNS
-- DNS-Based Reverse Proxy
-- Port Forwarding
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ Advanced Network Features
-
-- Cloudflare WARP integration
-- Application-based traffic routing
-- DNS resolver strategies
-- DNS over TCP
-- Cloudflare DNS IP rotation
-- Connection limits
-- Traffic quotas and accounting
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Monitoring & Management
-
-- Session management
-- Traffic accounting
-- Connection monitoring
-- Usage restrictions
-- Automated quota enforcement
-- Infrastructure status tracking
-
-</td>
-<td width="50%" valign="top">
-
-### 🔄 Automation & Control
-
-- Centralized configuration
-- Distributed agent operations
-- Automated IP rotation
-- Resolver health management
-- Scheduled network operations
-- Configurable connection policies
-
-</td>
-</tr>
-</table>
-
----
-
-## System Architecture
-
-X-NET follows a modular architecture that separates centralized management from distributed infrastructure operations.
-
-```mermaid
-flowchart TB
-    U["Administrator"] --> UI["X-NET Web Panel"]
-    UI <--> API["Go Backend / REST API"]
-    API <--> DB["Configuration & Data Layer"]
-    API <--> SM["Session Manager"]
-
-    SM <--> A1["Agent Node 01"]
-    SM <--> A2["Agent Node 02"]
-    SM <--> AN["Agent Node N"]
-
-    A1 --> S1["Network Services"]
-    A2 --> S2["Network Services"]
-    AN --> SN["Network Services"]
-
-    S1 --> P1["SSH / DNS / TCP / TLS"]
-    S2 --> P2["SSH / DNS / TCP / TLS"]
-    SN --> PN["SSH / DNS / TCP / TLS"]
-
-    style UI fill:#172554,stroke:#3B82F6,color:#FFFFFF
-    style API fill:#1E3A8A,stroke:#60A5FA,color:#FFFFFF
-    style SM fill:#312E81,stroke:#818CF8,color:#FFFFFF
-    style DB fill:#172554,stroke:#60A5FA,color:#FFFFFF
-```
-
-### Core Components
-
-| Component | Responsibility |
-|:---|:---|
-| Web Panel | Centralized administration interface |
-| Go Backend | Application logic and API services |
-| Session Manager | Connection and session coordination |
-| Agent | Remote infrastructure operations |
-| Network Services | Protocol and tunneling services |
-
----
-
-## Technology Stack
-
-Built with modern technologies selected for performance, maintainability, and reliability.
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=go,react,ts,tailwind,linux,cloudflare,git,github&theme=dark" alt="Technology Stack">
-
-<br><br>
-
-![Go](https://img.shields.io/badge/Backend-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![React](https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Linux](https://img.shields.io/badge/Platform-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-</div>
-
----
-
-## Core Repository
-
 <div align="center">
 
 <a href="https://github.com/xpanel-cp/x-net">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=xpanel-cp&repo=x-net&theme=github_dark&hide_border=true" alt="X-NET Core Repository">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="X-NET: Advanced Network Management and Infrastructure Platform">
+  </picture>
 </a>
-
-<br>
-
-[![Repository](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/xpanel-cp/x-net)
-[![Releases](https://img.shields.io/badge/RELEASE_HISTORY-2563EB?style=for-the-badge&logo=github)](https://github.com/xpanel-cp/x-net/releases)
-[![Issues](https://img.shields.io/badge/ISSUE_TRACKER-7C3AED?style=for-the-badge&logo=github)](https://github.com/xpanel-cp/x-net/issues)
-
-</div>
-
----
-
-## Development Activity
-
-Track the ongoing development of the X-NET core repository.
-
-<div align="center">
-
-![Last Commit](https://img.shields.io/github/last-commit/xpanel-cp/x-net?style=flat-square&label=Last%20Commit&color=2563EB)
-![Commit Activity](https://img.shields.io/github/commit-activity/m/xpanel-cp/x-net?style=flat-square&label=Monthly%20Activity&color=8B5CF6)
-![Contributors](https://img.shields.io/github/contributors/xpanel-cp/x-net?style=flat-square&label=Contributors&color=0891B2)
-![Open Issues](https://img.shields.io/github/issues/xpanel-cp/x-net?style=flat-square&label=Open%20Issues&color=F59E0B)
-![Forks](https://img.shields.io/github/forks/xpanel-cp/x-net?style=flat-square&label=Forks&color=64748B)
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xpanel-cp&repo=x-net&theme=github-compact&hide_border=true&area=true" width="100%" alt="X-NET Development Activity">
-
-</div>
-
----
-
-## Releases & Updates
-
-X-NET is continuously evolving with new capabilities, performance improvements, and infrastructure management features.
-
-<div align="center">
-
-<a href="https://github.com/xpanel-cp/x-net/releases/latest">
-  <img src="https://img.shields.io/github/v/release/xpanel-cp/x-net?style=for-the-badge&label=LATEST%20VERSION&color=2563EB" alt="Latest Version">
-</a>
-
-<a href="https://github.com/xpanel-cp/x-net/releases">
-  <img src="https://img.shields.io/badge/VIEW-ALL%20RELEASES-8B5CF6?style=for-the-badge&logo=github" alt="All Releases">
-</a>
-
-<br><br>
-
-**Stay updated with the latest improvements and announcements.**
-
-</div>
-
----
-
-## Documentation & Resources
-
-Explore the project, access technical resources, and follow development.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📚 Project Resources
-
-- [Main Repository](https://github.com/xpanel-cp/x-net)
-- [Installation & Setup](https://github.com/xpanel-cp/x-net)
-- [Release Notes](https://github.com/xpanel-cp/x-net/releases)
-- [Source Code](https://github.com/xpanel-cp/x-net)
-
-</td>
-<td width="50%" valign="top">
-
-### 💬 Community & Support
-
-- [GitHub Organization](https://github.com/xpanel-cp)
-- [Issue Tracker](https://github.com/xpanel-cp/x-net/issues)
-- [Feature Requests](https://github.com/xpanel-cp/x-net/issues)
-- [GitHub Discussions](https://github.com/xpanel-cp/x-net/discussions)
-
-</td>
-</tr>
-</table>
-
----
-
-## Contributing
-
-We welcome technical feedback, bug reports, and contributions that help improve the X-NET ecosystem.
-
-Before submitting a contribution:
-
-1. Review the existing project structure.
-2. Check existing issues and discussions.
-3. Describe your proposed changes clearly.
-4. Submit a pull request with relevant details and tests.
-
----
-
-<div align="center">
-
-<img src="assets/xnet-logo.png" width="100" alt="X-NET Logo">
-
-# X-NET
 
 ### Network Infrastructure, Simplified.
 
-**Built for Performance. Designed for Control.**
+Run your VPN, proxy and SSH services on one server or many, and manage them all from a single self-hosted panel.
 
+[![Latest release](https://img.shields.io/github/v/release/xpanel-cp/x-net?style=flat-square&label=release&labelColor=30363D&color=1677FF)](https://github.com/xpanel-cp/x-net/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/xpanel-cp/x-net/total?style=flat-square&label=downloads&labelColor=30363D&color=0891B2)](https://github.com/xpanel-cp/x-net/releases)
+[![Stars](https://img.shields.io/github/stars/xpanel-cp/x-net?style=flat-square&label=stars&labelColor=30363D&color=8250DF)](https://github.com/xpanel-cp/x-net)
+
+[**Install**](#install) &nbsp;·&nbsp; [**Capabilities**](#capabilities) &nbsp;·&nbsp; [**Architecture**](#architecture) &nbsp;·&nbsp; [**Protocols**](#protocols) &nbsp;·&nbsp; [**Support**](#support)
+
+</div>
+
+## Install
+
+On a fresh Ubuntu or Debian server (`amd64`), as `root`:
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/xpanel-cp/x-net/main/install/xnet.sh)
+```
+
+The installer lets you pick a version and a role: **panel** for your main server, **agent** for every node you add later. Run it again to update; your settings and database are kept.
+
+> [!TIP]
+> Put the panel behind a domain with HTTPS before you use it in production. A plain `http://IP:PORT` address is not encrypted.
+
+Full guide: [English](https://github.com/xpanel-cp/x-net/blob/main/README.en.md) · [فارسی](https://github.com/xpanel-cp/x-net/blob/main/README.md) · [Русский](https://github.com/xpanel-cp/x-net/blob/main/README.ru.md) · [中文](https://github.com/xpanel-cp/x-net/blob/main/README.zh.md)
+
+## Capabilities
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<br>
+<img src="assets/icons/nodes.svg" width="28" height="28" alt="">
+
+**Multi-node infrastructure**
+
+Manage every server from one panel. Each node runs an agent, stays in sync with your configuration and reports its health in real time.
+
+</td>
+<td width="50%" valign="top">
+<br>
+<img src="assets/icons/access.svg" width="28" height="28" alt="">
+
+**Security and access control**
+
+Super Admin, Operator and Reseller roles, two-factor login, IP-based access policies, and signed requests between panel and nodes.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<br>
+<img src="assets/icons/routing.svg" width="28" height="28" alt="">
+
+**Smart routing**
+
+Send only the services you choose through Cloudflare WARP, with automatic fallback to a direct connection. Add GeoSite, GeoIP and ad-blocking rules where you need them.
+
+</td>
+<td width="50%" valign="top">
+<br>
+<img src="assets/icons/protocols.svg" width="28" height="28" alt="">
+
+**Tunnels and reverse proxy**
+
+SSH over TCP, TLS, WebSocket and SlowDNS, plus port forwarding. Publish a service from a machine that has no public IP.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<br>
+<img src="assets/icons/monitoring.svg" width="28" height="28" alt="">
+
+**Traffic and sessions**
+
+Per-user traffic accounting, quotas and expiry dates. Device limits apply across all nodes together, not to each node separately.
+
+</td>
+<td width="50%" valign="top">
+<br>
+<img src="assets/icons/automation.svg" width="28" height="28" alt="">
+
+**Automation**
+
+Cloudflare DNS IP rotation with health checks, scheduled backups to Telegram, and Let's Encrypt certificates issued from the panel.
+
+</td>
+</tr>
+</table>
+
+## Architecture
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
+  <img src="assets/architecture-light.svg" width="100%" alt="One panel server with a web panel, Go backend and Session Manager, connected to several agent nodes that run sing-box and SSH. Users connect to the nodes.">
+</picture>
+</p>
+
+- **Blue, configuration:** the panel sends each node its settings in signed requests.
+- **Violet, sessions:** nodes check with the Session Manager, so a user's limit holds on every server.
+- **Cyan, traffic:** users connect directly to the nodes.
+
+## Protocols
+
+| Layer | Supported |
+|:--|:--|
+| **Core** | `VLESS` `VMess` `Trojan` `Shadowsocks` `Hysteria2` `TUIC` `WireGuard` `AnyTLS` `ShadowTLS` `NaiveProxy` |
+| **Transport** | `TCP` `WebSocket` `gRPC` `HTTP/2` `HTTPUpgrade` `QUIC` |
+| **Security** | `TLS` `Reality` |
+| **SSH** | `Direct` `WebSocket` `WebSocket + TLS` `Stunnel` `SlowDNS` `Dropbear` `BadVPN/UDPGW` |
+
+<details>
+<summary><b>Built with</b></summary>
 <br>
 
-[GitHub Organization](https://github.com/xpanel-cp) ·
-[Core Repository](https://github.com/xpanel-cp/x-net) ·
-[Latest Release](https://github.com/xpanel-cp/x-net/releases/latest)
+| Part | Technology |
+|:--|:--|
+| Proxy core | [sing-box](https://sing-box.sagernet.org) |
+| Backend and agent | Go |
+| Web panel | React, TypeScript, Tailwind CSS |
+| Platform | Linux with systemd |
+| Panel languages | English, فارسی, Русский, 中文 |
 
+</details>
+
+## Support
+
+| I want to… | Go to |
+|:--|:--|
+| Report a bug or request a feature | [Issues](https://github.com/xpanel-cp/x-net/issues) |
+| See what changed | [Release notes](https://github.com/xpanel-cp/x-net/releases) |
+| Report a security problem privately | [Security policy](https://github.com/xpanel-cp/x-net/blob/main/SECURITY.md) |
+
+A good bug report includes your X-NET version, your Linux distribution, the steps that cause the problem and the output of `journalctl -u xnet`. Remove passwords, keys and IP addresses first.
+
+<div align="center">
 <br>
 
-<sub>© X-NET Development Team</sub>
+If X-NET is useful to you, [give it a star](https://github.com/xpanel-cp/x-net).
+
+<sub>© 2026 X-NET · Free to use under the <a href="https://github.com/xpanel-cp/x-net/blob/main/LICENSE">X-NET Software License</a></sub>
 
 </div>
