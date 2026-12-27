@@ -40,7 +40,7 @@ Full guide: [English](https://github.com/xpanel-cp/x-net/blob/main/README.en.md)
 <tr>
 <td width="50%" valign="top">
 <br>
-<img src="assets/icons/nodes.svg" width="28" height="28" alt="">
+<img src="assets/icon/nodes.svg" width="28" height="28" alt="">
 
 **Multi-node infrastructure**
 
@@ -49,7 +49,7 @@ Manage every server from one panel. Each node runs an agent, stays in sync with 
 </td>
 <td width="50%" valign="top">
 <br>
-<img src="assets/icons/access.svg" width="28" height="28" alt="">
+<img src="assets/icon/access.svg" width="28" height="28" alt="">
 
 **Security and access control**
 
@@ -60,7 +60,7 @@ Super Admin, Operator and Reseller roles, two-factor login, IP-based access poli
 <tr>
 <td width="50%" valign="top">
 <br>
-<img src="assets/icons/routing.svg" width="28" height="28" alt="">
+<img src="assets/icon/routing.svg" width="28" height="28" alt="">
 
 **Smart routing**
 
@@ -69,7 +69,7 @@ Send only the services you choose through Cloudflare WARP, with automatic fallba
 </td>
 <td width="50%" valign="top">
 <br>
-<img src="assets/icons/protocols.svg" width="28" height="28" alt="">
+<img src="assets/icon/protocols.svg" width="28" height="28" alt="">
 
 **Tunnels and reverse proxy**
 
@@ -80,7 +80,7 @@ SSH over TCP, TLS, WebSocket and SlowDNS, plus port forwarding. Publish a servic
 <tr>
 <td width="50%" valign="top">
 <br>
-<img src="assets/icons/monitoring.svg" width="28" height="28" alt="">
+<img src="assets/icon/monitoring.svg" width="28" height="28" alt="">
 
 **Traffic and sessions**
 
@@ -89,7 +89,7 @@ Per-user traffic accounting, quotas and expiry dates. Device limits apply across
 </td>
 <td width="50%" valign="top">
 <br>
-<img src="assets/icons/automation.svg" width="28" height="28" alt="">
+<img src="assets/icon/automation.svg" width="28" height="28" alt="">
 
 **Automation**
 
